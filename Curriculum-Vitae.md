@@ -1,12 +1,9 @@
-# Curriculum Vitae di Claudio Tortorelli
+# Riepilogo
 
-Riepilogo
---------
 Sono fortemente motivato nello sviluppo di soluzioni software innovative, che richiedano interdisciplinarietà, ricerca e aggiornamento. A livello professionale ho sempre lavorato in team di sviluppo, assumendo anche ruoli di tutoraggio e coordinamento.
 Ho maturato un'esperienza decennale come programmatore C++ di applicazioni scientifiche con hardware custom, realizzate per software di fotogrammetria e computer vision. Attualmente sviluppo client e webservices dedicati al mondo della Firma Digitale, essenzialmente in Java.
 
-Esperienze di lavoro
-------
+# Esperienze di lavoro
 <h3><a href="https://www.pec.it/partner-firma-digitale.aspx" target="_blank"> Aruba S.p.A. </a></h3>  
 <h4>marzo 2016 - oggi</h4>  
 <h5>Sviluppatore senior</h5> 
