@@ -23,6 +23,14 @@ La mia attività in Aruba concerne anche:
 - documentazione dei sistemi ad uso interno
 
 In ambito aziendale ho seguito corsi di approfondimento su Docker, Kubernetes e Sicurezza (OWASP)
+
+<h3>Analisi forense</h3>  
+<h4>2017 - oggi</h4>  
+<h5>Ausiliario del Perito per indagini forensi</h5> 
+
+Collaboro saltuariamente come ausiliario nell'ambito di indagini informatiche forensi, utilizzando specifiche suite e tool dedicati al carving e alla classificazione dei dati oggetto dell'analisi.
+ 
+Anche in questo contesto ho applicato le mie conoscenze in campo fotogrammetrico e dell'analisi dell'immagine per fornire dati ad integrazione della perizia.
  
 <h3><a href="https://www.arsautomation.com/" target="_blank"> Ars Automation Srl </a></h3>  
 <h4>novembre 2015 - marzo 2016</h4> 
