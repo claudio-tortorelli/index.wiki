@@ -1,3 +1,4 @@
+- ## [Capire l'Oracolo](https://github.com/claudio-tortorelli/Testi-e-Scritti/blob/main/saggi%20brevi/capire-oracolo.md)
 - ## [Ammettiamo il dubbio](https://github.com/claudio-tortorelli/Testi-e-Scritti/blob/main/saggi%20brevi/5g-wireless-tecnologia-opinione.md)
 - ## [Covid Party](https://github.com/claudio-tortorelli/Testi-e-Scritti/blob/main/saggi%20brevi/coronavirus-2020-effetti.md)
 - ## [Le mie fonti](https://github.com/claudio-tortorelli/Testi-e-Scritti/blob/main/saggi%20brevi/cose-che-sono-importanti.md)
